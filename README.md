@@ -23,12 +23,6 @@ RadiKool ─再生─▶ ffplay.exe（ラッパー）─┤
                           ffmpeg.origin.exe / ffplay.origin.exe（本物・リネーム済み）
 ```
 
-- 挿入位置は、ffmpeg なら `-i` の前、ffplay なら入力URL（位置引数）の前。
-- 本物の名前は「自分自身のファイル名 + `.origin.exe`」で自動判定（`ffmpeg.exe`→`ffmpeg.origin.exe`、`ffplay.exe`→`ffplay.origin.exe`）。1つのビルド済み exe を両方にコピーするだけで動きます。
-- NHK など対象外の局（別ホスト）の引数は **一切変更しません**。
-- 既に `-headers` が付いている引数には **二重付与しません**。
-- 標準入出力（stdin/stdout/stderr）と終了コードを **完全に透過**するため、
-  RadiKool の録音停止（`q` 送信）もそのまま機能します。
 
 ## 動作環境
 
