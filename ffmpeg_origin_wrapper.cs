@@ -121,13 +121,14 @@ internal static class RkBitWrapper
         bool hasHeaders = false;
         for (int i = 0; i < args.Length; i++)
         {
-            // ★ここから追加
             if (args[i].Contains("f-radiko.smartstream.ne.jp"))
             {
                 string stationId = args[i].Split('/')[3];
                 args[i] = "https://alliance-stream-radiko.smartstream.ne.jp/so/playlist.m3u8?station_id=" + stationId + "&l=195&type=b&lsid=alliance&noad=1";
+            // エリアフリーの場合は以下のコメントを外し、上の行をコメントアウトする
+            //  args[i] = "https://alliance-stream-radiko.smartstream.ne.jp/so/playlist.m3u8?station_id=" + stationId + "&l=195&type=c&lsid=alliance&noad=1";
+
             }
-            // ★ここまで追加
             if (args[i] == "-headers")
             {
                 hasHeaders = true;

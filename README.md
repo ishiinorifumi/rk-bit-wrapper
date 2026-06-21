@@ -23,7 +23,6 @@ RadiKool ─再生─▶ ffplay.exe（ラッパー）─┤
                           ffmpeg.origin.exe / ffplay.origin.exe（本物・リネーム済み）
 ```
 
-
 ## 動作環境
 
 - Windows / .NET Framework 4.x（RadiKool が要求するため通常は導入済み）
@@ -31,7 +30,7 @@ RadiKool ─再生─▶ ffplay.exe（ラッパー）─┤
 
 ## 導入
 
-1. [rk-bit-wrapper.zip](https://github.com/ishiinorifumi/rk-bit-wrapper/releases/download/1.0/rk-bit-wrapper.zip) を解凍します。
+1. [`rk-bit-wrapper.zip`](https://github.com/ishiinorifumi/rk-bit-wrapper/releases/download/1.0/rk-bit-wrapper.zip) を解凍します。
 2. 中のファイル（`ffmpeg.wrapper.exe` / `wrap_n_rename_ffmpeg.bat` / `unwrap.bat`）を、
    **RadiKool の `libs` フォルダ**にコピーします。
    （`libs` は本物の `ffmpeg.exe` / `ffplay.exe` が入っているフォルダです。例: `…\radikool\libs`）
@@ -62,6 +61,11 @@ RadiKool ─再生─▶ ffplay.exe（ラッパー）─┤
 
 `build.bat` を実行すると、`.NET Framework` の `csc.exe` で
 [`ffmpeg_origin_wrapper.cs`](ffmpeg_origin_wrapper.cs) をコンパイルし、`ffmpeg.wrapper.exe` を生成します。
+
+## エリアフリーに対応する場合
+
+127行目あたりのパラメータ `type=b` を `type=c` に変更するとエリアフリーも再生できるらしいです（未確認）。
+そのあたりのコメント行に書き換え済みのものも残しておきました。
 
 ## ファイル一覧
 
