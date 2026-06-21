@@ -37,7 +37,7 @@ RadiKool ─再生─▶ ffplay.exe（ラッパー）─┤
 
 ## 導入
 
-1. [`rk-bit-wrapper.zip`](rk-bit-wrapper.zip) を解凍します。
+1. [rk-bit-wrapper.zip](https://github.com/ishiinorifumi/rk-bit-wrapper/releases/download/1.0/rk-bit-wrapper.zip) を解凍します。
 2. 中のファイル（`ffmpeg.wrapper.exe` / `wrap_n_rename_ffmpeg.bat` / `unwrap.bat`）を、
    **RadiKool の `libs` フォルダ**にコピーします。
    （`libs` は本物の `ffmpeg.exe` / `ffplay.exe` が入っているフォルダです。例: `…\radikool\libs`）
