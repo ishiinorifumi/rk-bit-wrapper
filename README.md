@@ -4,7 +4,7 @@
 
 LR 経由のコミュニティFMが `403 Forbidden` で失敗する問題の解決、および radiko の一部ストリーム（`f-radiko.smartstream.ne.jp`）を alliance 配信のプレイリスト URL に自動変換する機能を、RadiKool 本体を改変せずに提供します。
 
-
+リスラジの予約録音なら拙作アプリ [LR-REC](https://github.com/ishiinorifumi/lr-rec/)  もご検討ください。
 
 ## 仕組み
 
