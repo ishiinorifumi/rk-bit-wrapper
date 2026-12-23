@@ -1,5 +1,7 @@
 # rk-bit-wrapper
 
+> **2026年12月19日頃に配信URLが変更になり、録音・再生ができなくなりました。これをもちまして開発終了とします。**
+
 **RadiKool で LR 系・radiko 系の放送局を「録音」も「再生」もできるようにするラッパー**です。
 
 LR 経由のコミュニティFMが `403 Forbidden` で失敗する問題の解決、および radiko の一部ストリーム（`f-radiko.smartstream.ne.jp`）を alliance 配信のプレイリスト URL に自動変換する機能を、RadiKool 本体を改変せずに提供します。
